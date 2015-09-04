@@ -1,5 +1,5 @@
 # Getting Started with ADPassMon
-![adpassmon icon](images/icon_256x256.png)
+![adpassmon icon](wiki-images/icon_256x256.png)
 
 ## Overview
 ADPassMon is a small menu bar application that shows the number of days remaining until your Active Directory password expires. ADPassMon features:
