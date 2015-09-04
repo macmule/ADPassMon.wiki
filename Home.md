@@ -55,11 +55,11 @@ ADPassMon can also acquire and/or renew Kerberos tickets for you. In OS 10.6, Ap
 
 ### KerbMinder Integration
 
-If you have KerbMinder installed, ADPassMon will show an extra menu option that lets you enable and disable it.
+If you have [KerbMinder](https://github.com/pmbuko/KerbMinder) installed, ADPassMon will show an extra menu option that lets you enable and disable it.
 
-### Change Password Shortcut
+### Change Password
 
-ADPassMon’s lets you choose between two methods of changing your account passwords:
+ADPassMon lets you choose between two methods of changing your account passwords:
 
 **Native OS method**, which uses the standard password change window found in the Users & Groups preference pane.
 
