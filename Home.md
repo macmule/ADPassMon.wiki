@@ -1,5 +1,5 @@
 # Getting Started with ADPassMon
-![adpassmon icon](wiki-images/icon_256x256.png)
+![adpassmon icon](https://github.com/macmule/ADPassMon/wiki/images/icon_256x256.png)
 
 ## Overview
 ADPassMon is a small menu bar application that shows the number of days remaining until your Active Directory password expires. ADPassMon features:
@@ -25,19 +25,19 @@ ADPassMon was designed to keep users informed about upcoming password expiration
 
 **ADPassMon**, short for Active Directory Password Monitor, places an item in the menu bar that shows the number of days remaining until the password expires, simply and unobtrusively. Here it is on the left side.
 
-![menubar item](./images/menu.png)
+![menubar item](https://github.com/macmule/ADPassMon/wiki/images/menu.png)
 
 Hovering your cursor over the icon reveals more precise information in a tooltip.
 
-![tooltip](./images/menu_tooltip.png)
+![tooltip](https://github.com/macmule/ADPassMon/wiki/images/menu_tooltip.png)
 
 Clicking on the menu item reveals some additional features, which I’ll discuss further below.
 
-![menu items](./images/menu_down.png)
+![menu items](https://github.com/macmule/ADPassMon/wiki/images/menu_down.png)
 
 Selecting the Preferences item reveals the program’s configuration options. Note the message area at the top of the window. It will normally display the full password expiration information, but if can also display errors or other messages affecting use of the application.
 
-![prefs window](./images/prefs1.png)
+![prefs window](https://github.com/macmule/ADPassMon/wiki/images/prefs1.png)
 
 ### Auto or Manual Mode
 
@@ -47,7 +47,7 @@ By default, ADPassMon attempts to automatically acquire all the information it n
 
 If you have Growl installed or use OS X 10.8 with Notifcation Center, ADPassMon can optionally send you  notifications of impending password expirations. Check the Enable Notifications box and enter the number of days before the password expires that you want the warnings to start appearing. Warnings will appear every 12 hours after the threshold is reached. Each warning will resemble the following:
 
-![notification](./images/menu_notification.png)
+![notification](https://github.com/macmule/ADPassMon/wiki/images/menu_notification.png)
 
 ### Kerberos Tickets
 
@@ -63,11 +63,11 @@ ADPassMon’s lets you choose between two methods of changing your account passw
 
 **Native OS method**, which uses the standard password change window found in the Users & Groups preference pane.
 
-![os password method](./images/change_pass1.png)
+![os password method](https://github.com/macmule/ADPassMon/wiki/images/change_pass1.png)
 
 **ADPassMon method**, which uses ADPassMon's own dialog box to change the password and automatically sync the keychain password at the same time.
 
-![ADPassMon password method](./images/change_pass2.png)
+![ADPassMon password method](https://github.com/macmule/ADPassMon/wiki/images/change_pass2.png)
 
 ### App Reset
 
