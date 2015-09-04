@@ -73,4 +73,4 @@ ADPassMon’s lets you choose between two methods of changing your account passw
 
 If you’re experiencing trouble with ADPassMon, you can clear the settings and return the application to defaults by selecting the Reset tab in the Preferences window and clicking the Revert to Defaults button.
 
-![prefs reset](./images/prefs2.png)
+![prefs reset](https://github.com/macmule/ADPassMon/wiki/images/prefs2.png)
