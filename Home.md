@@ -11,7 +11,7 @@ ADPassMon is a small menu bar application that shows the number of days remainin
 * Change Password menu item, with optional password requirements reminder
 * offline functionality via cached expiry information
 * MCX support for ease of administration
-This software is released under the [MIT license](../License).
+This software is released under the [MIT license](./License).
 
 
 
