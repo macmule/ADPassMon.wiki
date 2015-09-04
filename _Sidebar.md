@@ -1,4 +1,4 @@
-## Home
+### Home
 * [Overview](https://github.com/macmule/ADPassMon/wiki#overview)
 * [Why ADPassMon?](https://github.com/macmule/ADPassMon/wiki#why-adpassmon)
 * [Features](https://github.com/macmule/ADPassMon/wiki#features)
