@@ -49,6 +49,8 @@ ADPassMon can optionally send you notifications of impending password expiration
 
 ![notification](https://github.com/macmule/ADPassMon/wiki/images/menu_notification.png)
 
+Clicking the change button will bring up the [Change Password dialog](https://github.com/macmule/ADPassMon/wiki#change-password-shortcut).
+
 ### Kerberos Tickets
 
 ADPassMon can also acquire and/or renew Kerberos tickets for you. In OS 10.6, Apple buried the graphical Kerberos ticket management tool — Ticket Viewer.app — inside the /System/Library/CoreServices folder. ADPassMon lets you request a new ticket or renew an existing ticket right from its menu. (A Kerberos ticket is required if you’re using Auto mode, so you’ll be prompted to obtain a ticket if you launch ADPassMon and don’t have a ticket.) This menu item will be disabled if the app cannot communicate with your AD domain.
