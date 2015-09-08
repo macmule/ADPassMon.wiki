@@ -63,11 +63,11 @@ If you have [KerbMinder](https://github.com/pmbuko/KerbMinder) installed, ADPass
 
 ADPassMon lets you choose between two methods of changing your account passwords:
 
-**Native OS method**, which uses the standard password change window found in the Users & Groups preference pane.
+**Native OS**, which uses the standard password change window found in the Users & Groups preference pane.
 
 ![os password method](https://github.com/macmule/ADPassMon/wiki/images/change_pass1.png)
 
-**ADPassMon method**, which uses ADPassMon's own dialog box to change the password and automatically sync the keychain password at the same time.
+**ADPassMon**, which uses ADPassMon's own dialog box to change the password and automatically sync the keychain password at the same time.
 
 ![ADPassMon password method](https://github.com/macmule/ADPassMon/wiki/images/change_pass2.png)
 
