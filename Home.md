@@ -45,7 +45,7 @@ By default, ADPassMon attempts to automatically acquire all the information it n
 
 ### Notification Center Alerts ###
 
-If you have Growl installed or use OS X 10.8 with Notifcation Center, ADPassMon can optionally send you  notifications of impending password expirations. Check the Enable Notifications box and enter the number of days before the password expires that you want the warnings to start appearing. Warnings will appear every 12 hours after the threshold is reached. Each warning will resemble the following:
+ADPassMon can optionally send you notifications of impending password expirations using OS X's Notification Center alerts. Check the **Enable Notifications** box and enter the number of days before the password expires that you want the warnings to start appearing. Warnings will appear every 12 hours after the threshold is reached. Each warning will resemble the following:
 
 ![notification](https://github.com/macmule/ADPassMon/wiki/images/menu_notification.png)
 
