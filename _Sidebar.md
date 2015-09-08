@@ -6,7 +6,7 @@
     * [Notification Center Alerts](https://github.com/macmule/ADPassMon/wiki#notification-center-alerts)
     * [Kerberos Tickets](https://github.com/macmule/ADPassMon/wiki#kerberos-tickets)
     * [KerbMinder Integration](https://github.com/macmule/ADPassMon/wiki#kerbminder-integration)
-    * [Change Password](https://github.com/macmule/ADPassMon/wiki#change-password-shortcut)
+    * [Change Password](https://github.com/macmule/ADPassMon/wiki#change-password)
     * [App Reset](https://github.com/macmule/ADPassMon/wiki#app-reset)
 
 [**Customization**](https://github.com/macmule/ADPassMon/wiki/Customization)
