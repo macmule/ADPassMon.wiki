@@ -49,7 +49,7 @@ ADPassMon can optionally send you notifications of impending password expiration
 
 ![notification](https://github.com/macmule/ADPassMon/wiki/images/menu_notification.png)
 
-Clicking the change button will bring up the [Change Password dialog](https://github.com/macmule/ADPassMon/wiki#change-password).
+Clicking the **Change** button will bring up the [Change Password dialog](https://github.com/macmule/ADPassMon/wiki#change-password).
 
 ### Kerberos Tickets
 
