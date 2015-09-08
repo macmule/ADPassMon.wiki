@@ -71,6 +71,10 @@ ADPassMon lets you choose between two methods of changing your account passwords
 
 ![ADPassMon password method](https://github.com/macmule/ADPassMon/wiki/images/change_pass2.png)
 
+### Check Keychain at launch
+
+When this option is enabled, ADPassMon will check to see if the user's keychain is locked when it launches. This is performed by trying to unlock the user's keychain. If it cannot unlock the keychain, the user is prompted to update their keychain password.
+
 ### App Reset
 
 If you’re experiencing trouble with ADPassMon, you can clear the settings and return the application to defaults by selecting the Reset tab in the Preferences window and clicking the Revert to Defaults button.
