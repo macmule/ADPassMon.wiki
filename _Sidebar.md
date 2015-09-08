@@ -7,6 +7,7 @@
     * [Kerberos Tickets](https://github.com/macmule/ADPassMon/wiki#kerberos-tickets)
     * [KerbMinder Integration](https://github.com/macmule/ADPassMon/wiki#kerbminder-integration)
     * [Change Password](https://github.com/macmule/ADPassMon/wiki#change-password)
+    * [Check Keychain at launch](https://github.com/macmule/ADPassMon/wiki#check-keychain-at-launch)
     * [App Reset](https://github.com/macmule/ADPassMon/wiki#app-reset)
 
 [**Customization**](https://github.com/macmule/ADPassMon/wiki/Customization)
