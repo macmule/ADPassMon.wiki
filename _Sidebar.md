@@ -20,4 +20,5 @@
 * [Lock out the Preferences window](https://github.com/macmule/ADPassMon/wiki/Customization#lock-out-the-preferences-window)
 * [Enable Keychain Lock Check](https://github.com/macmule/ADPassMon/wiki/Customization#enable-keychain-lock-check)
 * [Expiration Check Interval](https://github.com/macmule/ADPassMon/wiki/Customization#expiration-check-interval)
+
 [**License**](https://github.com/macmule/ADPassMon/wiki/License)
