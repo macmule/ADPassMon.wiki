@@ -13,5 +13,11 @@
 [**Customization**](https://github.com/macmule/ADPassMon/wiki/Customization)
 * [Skip Accessibility Check](https://github.com/macmule/ADPassMon/wiki/Customization#skip-accessibility-check)
 * [Change Password Mode](https://github.com/macmule/ADPassMon/wiki/Customization#change-password-mode)
-
+* [Keychain Info Dialog](https://github.com/macmule/ADPassMon/wiki/Customization#keychain-info-dialog)
+* [Password Policy Reminder](https://github.com/macmule/ADPassMon/wiki/Customization#password-policy-reminder)
+* [Password Change Website](https://github.com/macmule/ADPassMon/wiki/Customization#password-change-website)
+* [Disable password changes through ADPassMon](https://github.com/macmule/ADPassMon/wiki/Customization#disable-password-changes-through-adpassmon)
+* [Lock out the Preferences window](https://github.com/macmule/ADPassMon/wiki/Customization#lock-out-the-preferences-window)
+* [Enable Keychain Lock Check](https://github.com/macmule/ADPassMon/wiki/Customization#enable-keychain-lock-check)
+* [Expiration Check Interval](https://github.com/macmule/ADPassMon/wiki/Customization#expiration-check-interval)
 [**License**](https://github.com/macmule/ADPassMon/wiki/License)
