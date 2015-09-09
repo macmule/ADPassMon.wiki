@@ -11,5 +11,7 @@
     * [App Reset](https://github.com/macmule/ADPassMon/wiki#app-reset)
 
 [**Customization**](https://github.com/macmule/ADPassMon/wiki/Customization)
+    * [Skip Accessibility Check](https://github.com/macmule/ADPassMon/wiki/Customization#skip-accessibility-check)
+    * [Change Password Mode](https://github.com/macmule/ADPassMon/wiki/Customization#change-password-mode)
 
 [**License**](https://github.com/macmule/ADPassMon/wiki/License)
