@@ -2,7 +2,7 @@
 
 ADPassMon has a few custom options that are not exposed via the preferences window. You must write these options directly into ADPassMon's preference plist file, found here: `~/Library/Preferences/org.pmbuko.ADPassMon.plist`
 
-### Skip Accessibility Option Check
+### Skip Accessibility Check
 
 If you want to keep the Accessibility setup dialog box from appearing when your users first run ADPassMon, you can set the accTest preference value to 0 to disable it.
 
