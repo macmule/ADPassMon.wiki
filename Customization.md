@@ -66,3 +66,8 @@ By default, ADPassMon updates password exipration information every 4 hours, but
 
 	defaults write org.pmbuko.ADPassMon passwordCheckInterval -int "<interval in hours>"
 
+### Enable Running for Local Accounts
+
+By default, ADPassMon will not run if the logged in account is a local (non-AD) account. To override this and have ADPassMon run as if the account were an AD account (for example, if the computer is bound and your local account name matches your AD account name), use the following command:
+
+    defaults write org.pmbuko.ADPassMon runIfLocal -bool true
