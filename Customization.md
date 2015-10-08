@@ -2,7 +2,7 @@
 
 ADPassMon has a few custom options that are not exposed via the preferences window. You must write these options directly into ADPassMon's preference plist file, found here: `~/Library/Preferences/org.pmbuko.ADPassMon.plist`
 
-### Skip Accessibility Option Check
+### Skip Accessibility Check
 
 If you want to keep the Accessibility setup dialog box from appearing when your users first run ADPassMon, you can set the accTest preference value to 0 to disable it.
 
@@ -36,7 +36,7 @@ When the `pwPolicy` value is set, a policy reminder alert like the one below wil
 	
 ### Password Change Website
 
-If your organization uses a web-based password management tool, you can add a button to the password policy dialog that will take your users to that site. Set the following options to enable this feature:
+If your organization uses a web-based password management tool, you can add a button to the password policy dialog that will take your users to that site. You can also choose which browser to use if your site only supports Firefox, for example.
 
 	defaults write org.pmbuko.ADPassMon pwPolicyURLButton "<url button name>"
 	defaults write org.pmbuko.ADPassMon pwPolicyURLButtonURL "<some url>"
@@ -44,7 +44,7 @@ If your organization uses a web-based password management tool, you can add a bu
 
 ### Disable password changes through ADPassMon
 
-You may not wish the user to change their password via ADPassMon at all. You can set this with the following command or via MCX. Any password policy options you've set will still appear, but when the user clicks “OK” the dialog box is dismissed & no further action is taken. This option is available in the preferences window.
+You may not wish the user to change their password via ADPassMon at all (for example, if your users are required to use a website). You can set this with the following command or via MCX. Any password policy options you've set will still appear, but when the user clicks “OK” the dialog box is dismissed & no further action is taken. This option is available in the preferences window.
 
 	defaults write org.pmbuko.ADPassMon allowPasswordChange -bool "<boolean value>"
 
