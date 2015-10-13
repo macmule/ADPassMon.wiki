@@ -34,6 +34,14 @@ When the `pwPolicy` value is set, a policy reminder alert like the one below wil
 
 ![password policy dialog](./images/pwpolicy.png)
 	
+### Password Change Dialog Message
+
+You can customize content of the ADPassMon Change Password dialog by passing in your text (with line breaks, if you want to format it nicely) like so:
+
+  defaults write org.pmbuko.ADPassMon changePasswordPromptWindowText "Your text goes here.
+
+  With actual line breaks if you want."
+
 ### Password Change Website
 
 If your organization uses a web-based password management tool, you can add a button to the password policy dialog that will take your users to that site. You can also choose which browser to use if your site only supports Firefox, for example.

@@ -15,6 +15,7 @@
 * [Change Password Mode](https://github.com/macmule/ADPassMon/wiki/Customization#change-password-mode)
 * [Keychain Info Dialog](https://github.com/macmule/ADPassMon/wiki/Customization#keychain-info-dialog)
 * [Password Policy Reminder](https://github.com/macmule/ADPassMon/wiki/Customization#password-policy-reminder)
+* [Password Change Dialog Message](https://github.com/macmule/ADPassMon/wiki/Customization#password-change-dialog-message)
 * [Password Change Website](https://github.com/macmule/ADPassMon/wiki/Customization#password-change-website)
 * [Disable password changes through ADPassMon](https://github.com/macmule/ADPassMon/wiki/Customization#disable-password-changes-through-adpassmon)
 * [Lock out the Preferences window](https://github.com/macmule/ADPassMon/wiki/Customization#lock-out-the-preferences-window)
