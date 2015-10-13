@@ -38,8 +38,9 @@ When the `pwPolicy` value is set, a policy reminder alert like the one below wil
 
 You can customize content of the ADPassMon Change Password dialog by passing in your text (with line breaks, if you want to format it nicely) like so:
 
-  defaults write org.pmbuko.ADPassMon changePasswordPromptWindowText "Your text goes here.
-  With actual line breaks if you want."
+	defaults write org.pmbuko.ADPassMon changePasswordPromptWindowText "Your text goes here.
+	
+	With actual line breaks if you want."
 
 ### Password Change Website
 
