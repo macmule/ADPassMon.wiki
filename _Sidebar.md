@@ -23,4 +23,8 @@
 * [Expiration Check Interval](https://github.com/macmule/ADPassMon/wiki/Customization#expiration-check-interval)
 * [Enable Running for Local Accounts](https://github.com/macmule/ADPassMon/wiki/Customization#enable-running-for-local-accounts)
 
+[**Other Settings**](https://github.com/macmule/ADPassMon/wiki/Other-Settings)
+* [Login Window Password Expiration](https://github.com/macmule/ADPassMon/wiki/Other-Settings#login-window-password-expiration)
+* [Sync Keychain At Login](https://github.com/macmule/ADPassMon/wiki/Other-Settings#sync-keychain-at-login)
+
 [**License**](https://github.com/macmule/ADPassMon/wiki/License)
