@@ -25,3 +25,5 @@ The below should stop the prompt at login to unlock the keychain if it's found t
 `defaults write com.apple.keychainaccess -bool false`
 
 This should then let the user login & then receive a keychain lock prompt via ADPassMon if set.
+
+This can also be set via a user level Config Profile
