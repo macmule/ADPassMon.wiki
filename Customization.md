@@ -46,7 +46,7 @@ You can customize content of the ADPassMon Change Password dialog by passing in 
 
 If your organization uses a web-based password management tool, you can add a button to the password policy dialog that will take your users to that site. You can also choose which browser to use if your site only supports Firefox, for example.
 
-	defaults write org.pmbuko.ADPassMon pwPolicyURLButton "<url button name>"
+	defaults write org.pmbuko.ADPassMon pwPolicyURLButtonTitle "<url button name>"
 	defaults write org.pmbuko.ADPassMon pwPolicyURLButtonURL "<some url>"
 	defaults write org.pmbuko.ADPassMon pwPolicyURLBrowser "<browser name>"
 
@@ -60,7 +60,7 @@ You may not wish the user to change their password via ADPassMon at all (for exa
 
 If you wish to prevent your users from changing settings, you can disable access to the Preferences window. (Note: Users will still be able to enable or disable Notification Center alerts via the menu option.)
 
-	defaults write org.pmbuko.ADPassMon prefsLocked true
+	defaults write org.pmbuko.ADPassMon prefsLocked -bool true
 
 ### Enable Keychain Lock Check
 
