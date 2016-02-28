@@ -32,7 +32,7 @@ Amend the paths of the application as wanted & Label, & as always with LaunchAge
 
 The owner should be root & the mode, 644.
 
-### Standard
+### Standard LaunchAgent
 
 The below will run ADPassMon at login, but the user can quit the application.
 
@@ -53,7 +53,7 @@ The below will run ADPassMon at login, but the user can quit the application.
 </plist>
 ```
 
-### Persistant
+### Persistant LaunchAgent
 
 The below again will run at login, but will stop the user from being able to quit the application.
 
