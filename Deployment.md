@@ -2,7 +2,7 @@
 
 There are a few things to think of when deploying ADPassMon, below are some pointers.
 
-## Application Bundle
+## Application
 
 ADPassMon itself is an Application, so is to be deployed via your tools as any other.
 
