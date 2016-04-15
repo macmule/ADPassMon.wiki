@@ -76,6 +76,80 @@ The below again will run at login, but will stop the user from being able to qui
 </plist>
 ```
 
+### Preinstall/Postinstall script
+
+If you are deploying ADPassMon through a standard Apple package installer and want to make sure the app is unloaded and reloaded through your launch agent, the following preinstall and postinstall scripts will let you do just that. Note, you should edit the LAUNCH_AGENT_PATH variable with the exact file name used for your Launch Agent.
+
+#### preinstall
+```
+#!/bin/bash
+
+#Path to Launch Agent
+#Edit the Launch Agent file name
+LAUNCH_AGENT_PATH="$3/Library/LaunchAgents/com.company.adpassmon.plist"
+
+#Determine current user, user's Process ID, user's User ID, and OS version
+currentUser=$(python -c 'from SystemConfiguration import SCDynamicStoreCopyConsoleUser; import sys; username = (SCDynamicStoreCopyConsoleUser(None, None, None) or [None])[0]; username = [username,""][username in [u"loginwindow", None, u""]]; sys.stdout.write(username + "\n");')
+currentUserPID=$(pgrep WindowServer -m1)
+currentUserUID=$(id -u "$currentUser")
+osvers=$(/usr/bin/sw_vers -productVersion | /usr/bin/cut -d . -f 2)
+
+if [ ! -e "$LAUNCH_AGENT_PATH" ]; then
+    /bin/echo "Launch agent not found at path: $LAUNCH_AGENT_PATH"
+    exit 0
+fi
+
+if [[ $osvers -lt 10 ]]; then
+    /bin/launchctl bsexec "$currentUserPID" /bin/launchctl unload "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+elif [[ $osvers -eq 10 ]]; then
+    /bin/launchctl asuser "$currentUserUID" /bin/launchctl unload "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+elif [[ $osvers -ge 11 ]]; then
+    /bin/launchctl bootout "gui/$currentUserUID" "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+else
+    /bin/echo "Not a supported operating system: $osvers"
+    exit 1
+fi
+
+#Path to app
+AppPath="$3/Applications/Utilities/ADPassMon.app"
+
+if [ -d "$AppPath" ]; then
+	/bin/rm -rf "$AppPath"
+fi
+```
+
+#### postinstall
+```
+#!/bin/bash
+
+#Path to Launch Agent
+#Edit the Launch Agent file name
+LAUNCH_AGENT_PATH="$3/Library/LaunchAgents/com.company.adpassmon.plist"
+
+#Determine current user, user's Process ID, user's User ID, and OS version
+currentUser=$(python -c 'from SystemConfiguration import SCDynamicStoreCopyConsoleUser; import sys; username = (SCDynamicStoreCopyConsoleUser(None, None, None) or [None])[0]; username = [username,""][username in [u"loginwindow", None, u""]]; sys.stdout.write(username + "\n");')
+currentUserPID=$(pgrep WindowServer -m1)
+currentUserUID=$(id -u "$currentUser")
+osvers=$(/usr/bin/sw_vers -productVersion | /usr/bin/cut -d . -f 2)
+
+if [ ! -e "$LAUNCH_AGENT_PATH" ]; then
+    /bin/echo "Launch agent not found at path: $LAUNCH_AGENT_PATH"
+    exit 0
+fi
+
+if [[ $osvers -lt 10 ]]; then
+    /bin/launchctl bsexec "$currentUserPID" /bin/launchctl load "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+elif [[ $osvers -eq 10 ]]; then
+    /bin/launchctl asuser "$currentUserUID" /bin/launchctl load "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+elif [[ $osvers -ge 11 ]]; then
+    /bin/launchctl bootstrap "gui/$currentUserUID" "$LAUNCH_AGENT_PATH" > /dev/null 2>&1 &
+else
+    /bin/echo "Not a supported operating system: $osvers"
+    exit 1
+fi
+```
+
+
 ## Preferences
 
 When you first run ADPassMon, you'll get a few prompts, including the below. This also appears when no settings are set.
